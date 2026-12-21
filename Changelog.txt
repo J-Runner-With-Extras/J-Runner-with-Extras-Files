@@ -2,6 +2,24 @@ J-Runner with Extras Changelog
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+V3.5.0:
+
+- Added: Experimental 17559 patch set for DD1 systems that can redirect the reset vector to flash
+- Added: hddbootanim patch for 17559 to redirect boot animation to the hard drive with flash as a fallback (Thanks to GoobyCorp for the patch)
+- Added: "custom" optional patch for user-supplied patches so a command line xebuild run is not needed
+- Changed: xeBuild has been updated, see below for list of fixes.
+- Fixed: Syscall 0 execute_code operation fixed, blobs can now return from the syscall properly (Thanks to Grimdoomer for the patch source)
+
+V3.5.0 Bundled xeBuild changes:
+- Added: Native RGH3 and XDKBuild support, should resolve issues on consoles with bad blocks at the beginning of flash
+- Added: Support for building 64MiB images for Xenon, Zephyr, and Falcon boards
+- Added: Support for building images for DD1 systems that can redirect the reset vector to flash
+- Added: Support for building images with CF LDV > 32 and CF LDV = 0
+- Fixed: Resolve image header fields being left blank
+- Fixed: Use correct block size for BB trinity and BB corona images
+- Fixed: Use correct crypto for Xenon LDV 2 CBs
+- Fixed: Usage text now describes all options of the tools
+
 V3.4.0 r8:
 
 - Added: Filesystem and Mobile.dat extraction tabs in debug mode
