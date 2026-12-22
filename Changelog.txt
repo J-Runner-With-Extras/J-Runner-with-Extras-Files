@@ -8,6 +8,7 @@ V3.5.0:
 - Added: hddbootanim patch for 17559 to redirect boot animation to the hard drive with flash as a fallback (Thanks to GoobyCorp for the patch)
 - Added: "custom" optional patch for user-supplied patches so a command line xebuild run is not needed
 - Changed: xeBuild has been updated, see below for list of fixes.
+- Fixed: E79 error when building an 1888 DevGL or Glitch2m image
 - Fixed: Syscall 0 execute_code operation fixed, blobs can now return from the syscall properly (Thanks to Grimdoomer for the patch source)
 
 V3.5.0 Bundled xeBuild changes:
