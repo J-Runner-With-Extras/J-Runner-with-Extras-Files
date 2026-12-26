@@ -19,7 +19,7 @@ The 1838 kernel has the following restrictions:
 
 1838 is a bit of a weird situation- it doesn't support retail formatted hard drives, and xshell doesn't support loading anything from a flash drive. On 64mb machines you've got access to the dash and can format a drive, however on a 16mb machine there simply isn't enough room for the "real" dash.xex. That means you're effectively locked out of actually *doing anything* with the system unless you format a hard drive outside of the 360.
 
-This distribution of 1838 includes an xexmenu-style file browser under __nandfiles/dash.xex__ that can browse FAT32 formatted USB devices (in addition to the hard drive or flashfs) and launch xex or exe format applications. It can also launch XeLL from NAND (xell-gggggg.bin is stored in the flashfs)
+This distribution of 1838 includes an xexmenu-style file browser under __nandfiles/dash.xex__ that can browse FAT32 formatted USB devices (in addition to the hard drive or flashfs) and launch xex or exe format applications. It can also launch XeLL from NAND (xell.bin is stored in the flashfs)
 
 Does this count as the world's first XEX1 homebrew?
 
