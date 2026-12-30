@@ -7,12 +7,15 @@ V3.5.0:
 - Added: "custom" optional patch for user-supplied patches so a command line xebuild run is not needed
 - Added: Experimental 17559 patch set for DD1 systems that can redirect the reset vector to flash
 - Added: hddbootanim patch for 17559 to redirect boot animation to the hard drive with flash as a fallback (Thanks to GoobyCorp for the patch)
+- Added: RGLoader now shows the Y: drive (xefu partition) in Xbox 360 Neighborhood
 - Added: Support for 1888 JTAG images
 - Changed: Bundled XeLL is now a universal XeLL binary (xell.bin replaces xell-1f, xell-2f, xell-gggggg)
 - Changed: Bundled XeLL now supports DD1
 - Changed: xeBuild has been updated, see below for list of fixes.
 - Fixed: Console identification should no longer misidentify images using CB_A 9188 as trinity
 - Fixed: E79 error when building an 1888 DevGL or Glitch2m image
+- Fixed: RGLoader 17489 now ships the correct xbdm.xex and xstudio.xex (Should resolve issues on 1GB consoles)
+- Fixed: RGLoader rglXam.rglp corrected to remove an erroneous patch
 - Fixed: Syscall 0 execute_code operation fixed, blobs can now return from the syscall properly (Thanks to Grimdoomer for the patch source)
 
 V3.5.0 Bundled xeBuild changes:
